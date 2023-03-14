@@ -1,0 +1,1 @@
+This wiki is intended to explain the features of the mod from a user perspective, though it might get extended to explain the code at some point as well.
